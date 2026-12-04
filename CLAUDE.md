@@ -25,7 +25,7 @@ mvn test -pl phive-rules-oioubl-legacy             # Tests for one module
 mvn test -pl phive-rules-peppol-legacy -Dtest=PeppolLegacyValidationBisEuropeTest
 ```
 
-CI runs on Java 17, 21, 25. Target is Java 17.
+CI runs on Java 21 and 25 and deploys snapshots from 21. Target is Java 21 (since 5.0.0, like `phive-rules`). Use `j21 && mvn ...` locally.
 
 ### Relationship to `phive-rules`
 
@@ -80,6 +80,11 @@ Same as `phive-rules`: **ph-commons 12.x** and **JSpecify** nullness annotations
 ## Schematron Rules
 
 Validation rules are pre-compiled: `.sch` → `.xslt` via `ph-schematron-maven-plugin`. The compiled XSLT files are committed under `src/main/resources/external/schematron/`. The plugin executions are commented out in the module POMs; they exist for reference only — legacy rule sets are frozen and should not need regeneration.
+
+XSLT processor and time zone (since 5.0.0): every `createXslt…` call passes `CXsltProcessor.PHOXTROT` (a package-private constants class per module, one shared instance) and the time zone `null`.
+- All legacy rule sets use phoxtrot. Unlike in `phive-rules`, the processor is not chosen per XSLT by a benchmark: performance matters less here, and Saxon 13.1 cannot compile 49 of the OIOUBL XSLTs ([Saxon issue 7357](https://saxonica.plan.io/issues/7357)). A rule set moved here from `phive-rules` switches to `CXsltProcessor.PHOXTROT` as well.
+- No legacy XSLT uses `current-date()`/`current-dateTime()`/`implicit-timezone()` in a rule (OIOUBL 3.0.1 `OIOUBL-Invoice-Response.xslt` only writes `current-dateTime()` into its metadata), so no time zone is set. Check moved XSLTs for these functions; the 16 OIOUBL 2.0.2 `.xsl` files are UTF-16 encoded, so search them decoded, not with a plain `grep`.
+- The OIOUBL 2.0.2 rule sets use the validation type `SCHEMATRON_OIOUBL` via `ValidationExecutorSchematronBuilder.oioubl` (`OIOUBLLegacyValidation._createOIOUBL`); their XSLTs declare version 1.0.
 
 ## Testing
 

@@ -144,24 +144,32 @@ public final class PeppolLegacyValidationPintAUNZ
                    .displayName ("Peppol PINT A-NZ Invoice (UBL) 1.0.1")
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_AUNZ_PINT_UBL_CREDIT_NOTE_1_0_1)
                    .displayName ("Peppol PINT A-NZ Credit Note (UBL) 1.0.1")
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
 
       final String sBaseSelfBilling = BASE_PATH + "1.0.1/xslt/selfbilling/";
@@ -170,24 +178,32 @@ public final class PeppolLegacyValidationPintAUNZ
                    .displayName ("Peppol PINT A-NZ Invoice Self-Billing (UBL) 1.0.1")
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_AUNZ_PINT_UBL_CREDIT_NOTE_SELF_BILLING_1_0_1)
                    .displayName ("Peppol PINT A-NZ Credit Note Self-Billing (UBL) 1.0.1")
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
     }
 
@@ -200,12 +216,16 @@ public final class PeppolLegacyValidationPintAUNZ
                    .deprecated ()
                    .validFrom (V1_1_0_VALID_PER_UTC)
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_AUNZ_PINT_UBL_CREDIT_NOTE_1_1_0)
@@ -213,12 +233,16 @@ public final class PeppolLegacyValidationPintAUNZ
                    .deprecated ()
                    .validFrom (V1_1_0_VALID_PER_UTC)
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
 
       final String sBaseSelfBilling = BASE_PATH + "1.1.0/xslt/selfbilling/";
@@ -228,12 +252,16 @@ public final class PeppolLegacyValidationPintAUNZ
                    .deprecated ()
                    .validFrom (V1_1_0_VALID_PER_UTC)
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_AUNZ_PINT_UBL_CREDIT_NOTE_SELF_BILLING_1_1_0)
@@ -241,12 +269,16 @@ public final class PeppolLegacyValidationPintAUNZ
                    .deprecated ()
                    .validFrom (V1_1_0_VALID_PER_UTC)
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
     }
 
@@ -259,12 +291,16 @@ public final class PeppolLegacyValidationPintAUNZ
                    .deprecated ()
                    .validFrom (V1_1_1_VALID_PER_UTC)
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_AUNZ_PINT_UBL_CREDIT_NOTE_1_1_1)
@@ -272,12 +308,16 @@ public final class PeppolLegacyValidationPintAUNZ
                    .deprecated ()
                    .validFrom (V1_1_1_VALID_PER_UTC)
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
 
       final String sBaseSelfBilling = BASE_PATH + "1.1.1/xslt/selfbilling/";
@@ -287,12 +327,16 @@ public final class PeppolLegacyValidationPintAUNZ
                    .deprecated ()
                    .validFrom (V1_1_1_VALID_PER_UTC)
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_AUNZ_PINT_UBL_CREDIT_NOTE_SELF_BILLING_1_1_1)
@@ -300,12 +344,16 @@ public final class PeppolLegacyValidationPintAUNZ
                    .deprecated ()
                    .validFrom (V1_1_1_VALID_PER_UTC)
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-UBL-validation-preprocessed.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (new ClassPathResource (sBaseSelfBilling +
-                                                                                       "PINT-jurisdiction-aligned-rules.xslt",
-                                                                                       _getCL ()), aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-UBL-validation-preprocessed.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (new ClassPathResource (sBaseSelfBilling +
+                                                                                        "PINT-jurisdiction-aligned-rules.xslt",
+                                                                                        _getCL ()), aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
     }
   }

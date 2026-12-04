@@ -106,14 +106,18 @@ public final class PeppolValidation2025_03
                  .displayName ("OpenPeppol UBL Invoice Self-Billing" + sVersion + sAkaVersionBilling)
                  .deprecated ()
                  .basedOn (aVESInv_1_3_13)
-                 .addSchematron (PhiveRulesUBLHelper.createXSLT_UBL21 (aPeppolSB))
+                 .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (aPeppolSB,
+                                                                       CXsltProcessor.PHOXTROT,
+                                                                       null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_CREDIT_NOTE_SELF_BILLING_UBL_V3)
                  .displayName ("OpenPeppol UBL Credit Note Self-Billing" + sVersion + sAkaVersionBilling)
                  .deprecated ()
                  .basedOn (aVESCN_1_3_13)
-                 .addSchematron (PhiveRulesUBLHelper.createXSLT_UBL21 (aPeppolSB))
+                 .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (aPeppolSB,
+                                                                       CXsltProcessor.PHOXTROT,
+                                                                       null))
                  .registerInto (aRegistry);
   }
 }

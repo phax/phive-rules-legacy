@@ -337,16 +337,24 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion100)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_100, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_100, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_100, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_100, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_100)
                  .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion100)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_100, aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_100, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_100, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_100, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // Self-billing
@@ -355,17 +363,25 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion100)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_100, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_100, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_100, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_100, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_100)
                  .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion100)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_100,
-                                                              aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_100, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_100,
+                                                               aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_100, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // 1.0.1
@@ -375,16 +391,24 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion101)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_101, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_101, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_101, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_101, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_101)
                  .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion101)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_101, aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_101, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_101, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_101, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // Self-billing
@@ -393,17 +417,25 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion101)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_101, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_101, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_101, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_101, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_101)
                  .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion101)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_101,
-                                                              aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_101, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_101,
+                                                               aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_101, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // 1.0.2
@@ -413,16 +445,24 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion102)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_102, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_102, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_102, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_102, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_102)
                  .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion102)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_102, aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_102, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_102, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_102, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // Self-billing
@@ -431,17 +471,25 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion102)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_102, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_102, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_102, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_102, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_102)
                  .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion102)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_102,
-                                                              aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_102, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_102,
+                                                               aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_102, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // 1.0.3
@@ -451,16 +499,24 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion103)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_103, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_103, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_103, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_103, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_103)
                  .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion103)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_103, aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_103, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_103, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_103, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // Self-billing
@@ -469,17 +525,25 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion103)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_103, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_103, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_103, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_103, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_103)
                  .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion103)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_103,
-                                                              aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_103, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_103,
+                                                               aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_103, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // 1.0.4
@@ -489,16 +553,24 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion104)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_104, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_104, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_104, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_104, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_104)
                  .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion104)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_104, aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_104, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_104, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_104, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // Self-billing
@@ -507,17 +579,25 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion104)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_104, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_104, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_104, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_104, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_104)
                  .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion104)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_104,
-                                                              aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_104, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_104,
+                                                               aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_104, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // 1.0.5
@@ -527,16 +607,24 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion105)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_105, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_105, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_105, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_105, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_105)
                  .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion105)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_105, aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_105, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_105, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_105, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // Self-billing
@@ -545,17 +633,25 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion105)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_105, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_105, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_105, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_105, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_105)
                  .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion105)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_105,
-                                                              aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_105, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_105,
+                                                               aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_105, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // 1.0.6
@@ -565,16 +661,24 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion106)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_106, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_106, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_106, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_106, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_106)
                  .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion106)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_106, aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_106, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_106, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_106, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // Self-billing
@@ -583,17 +687,25 @@ public final class PeppolLegacyValidationBisAUNZ
                  .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion106)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_106, aNSCtxInvoice))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_106, aNSCtxInvoice))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_106, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_106, aNSCtxInvoice,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
                  .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_106)
                  .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion106)
                  .deprecated ()
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_106,
-                                                              aNSCtxCreditNote))
-                 .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_106, aNSCtxCreditNote))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_106,
+                                                               aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
+                 .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_106, aNSCtxCreditNote,
+                                                               CXsltProcessor.PHOXTROT,
+                                                               null))
                  .registerInto (aRegistry);
 
     // 1.0.7
@@ -614,16 +726,24 @@ public final class PeppolLegacyValidationBisAUNZ
                    .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion107)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_107, aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_107, aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_107, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_107, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_107)
                    .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion107)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_107, aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_107, aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_107, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_107, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
 
       // Self-billing
@@ -632,18 +752,26 @@ public final class PeppolLegacyValidationBisAUNZ
                    .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion107)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_107,
-                                                                aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_107, aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_107,
+                                                                 aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_107, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_107)
                    .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion107)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_107,
-                                                                aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_107, aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_107,
+                                                                 aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_107, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
     }
 
@@ -665,16 +793,24 @@ public final class PeppolLegacyValidationBisAUNZ
                    .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion108)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_108, aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_108, aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_108, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_108, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_108)
                    .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion108)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_108, aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_108, aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_108, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_108, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
 
       // Self-billing
@@ -683,18 +819,26 @@ public final class PeppolLegacyValidationBisAUNZ
                    .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion108)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_108,
-                                                                aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_108, aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_108,
+                                                                 aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_108, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_108)
                    .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion108)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_108,
-                                                                aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (BIS3_BILLING_AUNZ_UBL_108, aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_PEPPOL_SELF_BILLING_108,
+                                                                 aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (BIS3_BILLING_AUNZ_UBL_108, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
     }
 
@@ -713,16 +857,24 @@ public final class PeppolLegacyValidationBisAUNZ
                    .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResInv, aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResShared, aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResInv, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResShared, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_109)
                    .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResInv, aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResShared, aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResInv, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResShared, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
 
       // Self-billing
@@ -731,16 +883,24 @@ public final class PeppolLegacyValidationBisAUNZ
                    .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResSB, aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResShared, aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResSB, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResShared, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_109)
                    .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResSB, aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResShared, aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResSB, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResShared, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
     }
 
@@ -759,16 +919,24 @@ public final class PeppolLegacyValidationBisAUNZ
                    .displayName ("A-NZ Peppol BIS3 Invoice (UBL) " + sVersion)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResInv, aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResShared, aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResInv, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResShared, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_1_0_10)
                    .displayName ("A-NZ Peppol BIS3 Credit Note (UBL) " + sVersion)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResInv, aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResShared, aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResInv, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResShared, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
 
       // Self-billing
@@ -777,16 +945,24 @@ public final class PeppolLegacyValidationBisAUNZ
                    .displayName ("A-NZ Peppol BIS3 Invoice Self-Billing (UBL) " + sVersion)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResSB, aNSCtxInvoice))
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResShared, aNSCtxInvoice))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResSB, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResShared, aNSCtxInvoice,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OPENPEPPOL_BIS3_AUNZ_UBL_CREDIT_NOTE_SELF_BILLING_1_0_10)
                    .displayName ("A-NZ Peppol BIS3 Credit Note Self-Billing (UBL) " + sVersion)
                    .deprecated ()
                    .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResSB, aNSCtxCreditNote))
-                   .addSchematron (PhiveRulesHelper.createXSLT (aResShared, aNSCtxCreditNote))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResSB, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
+                   .addSchematron (PhiveRulesHelper.createXslt2 (aResShared, aNSCtxCreditNote,
+                                                                 CXsltProcessor.PHOXTROT,
+                                                                 null))
                    .registerInto (aRegistry);
     }
   }

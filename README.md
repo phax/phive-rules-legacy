@@ -101,6 +101,15 @@ ValidationRulesRegistrar.registerAllValidationRules (aRegistry);
 
 # News and noteworthy
 
+v5.0.0 - work in progress
+* Requires Java 21 as the minimum version (was Java 17)
+* Updated to phive-rules 5.0.0, phive-rules-foundations 6.0.0, phive-rules-shared 2.0.0, phive 13.0.1 and ph-schematron 11.2.0
+* All Schematron XSLTs explicitly use the phoxtrot XSLT processor instead of the default Saxon
+  * For the legacy rule sets, performance is less important than for the current ones, so they were not benchmarked per XSLT as in phive-rules
+  * Saxon 13.1 cannot compile 49 of the legacy OIOUBL XSLTs (`IllegalStateException: Bad parent pointer in expression tree`, [Saxon issue 7357](https://saxonica.plan.io/issues/7357)) - with phoxtrot they work
+* The OIOUBL 2.0.2 rule sets are created via `ValidationExecutorSchematronBuilder.oioubl`, because `ValidationExecutorSchematron.createOIOUBL` was removed in phive 13
+* No legacy rule depends on the current date, so no time zone is set
+
 v4.6.2 - 2026-11-15
 * Added new submodule `phive-rules-legacy-bom` - a Maven Bill of Materials (BOM) for all phive-rules-legacy artefacts
 * The parent POM now imports the new BOMs of ph-commons, ph-schematron, ph-diver, phive, phive-rules-foundations and phive-rules instead of their parent POMs
