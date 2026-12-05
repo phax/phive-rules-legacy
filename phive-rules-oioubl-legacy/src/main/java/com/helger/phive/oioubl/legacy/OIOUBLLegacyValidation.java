@@ -32,6 +32,7 @@ import com.helger.phive.en16931.EN16931Validation;
 import com.helger.phive.rules.shared.DVRHelper;
 import com.helger.phive.rules.shared.PhiveRulesHelper;
 import com.helger.phive.rules.shared.PhiveRulesUBLHelper;
+import com.helger.phive.rules.shared.PhiveRulesXsltProcessor;
 import com.helger.phive.xml.executorset.VesXmlBuilder;
 import com.helger.phive.xml.schematron.SchematronNamespaceBeautifier;
 import com.helger.phive.xml.schematron.ValidationExecutorSchematron;
@@ -188,7 +189,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 +
                                                                          "OIOUBL_ApplicationResponse_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_CATALOGUE)
@@ -197,7 +198,7 @@ public final class OIOUBLLegacyValidation
                    .addXSD (UBL20Marshaller.getAllCatalogueXSDs ())
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 + "OIOUBL_Catalogue_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_CATALOGUE_DELETION)
@@ -207,7 +208,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 +
                                                                          "OIOUBL_CatalogueDeletion_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_CATALOGUE_ITEM_SPECIFICATION_UPDATE)
@@ -217,7 +218,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 +
                                                                          "OIOUBL_CatalogueItemSpecificationUpdate_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_CATALOGUE_PRICING_UPDATE)
@@ -227,7 +228,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 +
                                                                          "OIOUBL_CataloguePricingUpdate_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_CATALOGUE_REQUEST)
@@ -237,7 +238,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 +
                                                                          "OIOUBL_CatalogueRequest_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_CREDIT_NOTE)
@@ -246,7 +247,7 @@ public final class OIOUBLLegacyValidation
                    .addXSD (UBL20Marshaller.getAllCreditNoteXSDs ())
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 + "OIOUBL_CreditNote_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_INVOICE)
@@ -255,7 +256,7 @@ public final class OIOUBLLegacyValidation
                    .addXSD (UBL20Marshaller.getAllInvoiceXSDs ())
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 + "OIOUBL_Invoice_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_ORDER)
@@ -264,7 +265,7 @@ public final class OIOUBLLegacyValidation
                    .addXSD (UBL20Marshaller.getAllOrderXSDs ())
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 + "OIOUBL_Order_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_ORDER_CANCELLATION)
@@ -274,7 +275,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 +
                                                                          "OIOUBL_OrderCancellation_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_ORDER_CHANGE)
@@ -283,7 +284,7 @@ public final class OIOUBLLegacyValidation
                    .addXSD (UBL20Marshaller.getAllOrderChangeXSDs ())
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 + "OIOUBL_OrderChange_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_ORDER_RESPONSE)
@@ -293,7 +294,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 +
                                                                          "OIOUBL_OrderResponse_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_ORDER_RESPONSE_SIMPLE)
@@ -303,7 +304,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 +
                                                                          "OIOUBL_OrderResponseSimple_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_REMINDER)
@@ -312,7 +313,7 @@ public final class OIOUBLLegacyValidation
                    .addXSD (UBL20Marshaller.getAllReminderXSDs ())
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 + "OIOUBL_Reminder_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
                    .vesID (VID_OIOUBL_STATEMENT)
@@ -321,7 +322,7 @@ public final class OIOUBLLegacyValidation
                    .addXSD (UBL20Marshaller.getAllStatementXSDs ())
                    .addSchematron (_createOIOUBL (new ClassPathResource (sPath202 + "OIOUBL_Statement_Schematron.xsl",
                                                                          _getCL ()),
-                                                  CXsltProcessor.PHOXTROT))
+                                                  PhiveRulesXsltProcessor.PHOXTROT))
                    .registerInto (aRegistry);
     }
 
@@ -336,7 +337,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (new ClassPathResource (sPath +
                                                                                                 "OIOUBL-Creditnote.xslt",
                                                                                                 _getCL ()),
-                                                                         CXsltProcessor.PHOXTROT,
+                                                                         PhiveRulesXsltProcessor.PHOXTROT,
                                                                          null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
@@ -347,7 +348,7 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (new ClassPathResource (sPath +
                                                                                                 "OIOUBL-Invoice.xslt",
                                                                                                 _getCL ()),
-                                                                         CXsltProcessor.PHOXTROT,
+                                                                         PhiveRulesXsltProcessor.PHOXTROT,
                                                                          null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
@@ -358,12 +359,12 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (new ClassPathResource (sPath +
                                                                                                 "DK-PEPPOLBIS-T111.xslt",
                                                                                                 _getCL ()),
-                                                                         CXsltProcessor.PHOXTROT,
+                                                                         PhiveRulesXsltProcessor.PHOXTROT,
                                                                          null))
                    .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (new ClassPathResource (sPath +
                                                                                                 "OIOUBL-Invoice-Response.xslt",
                                                                                                 _getCL ()),
-                                                                         CXsltProcessor.PHOXTROT,
+                                                                         PhiveRulesXsltProcessor.PHOXTROT,
                                                                          null))
                    .registerInto (aRegistry);
       VesXmlBuilder.builder ()
@@ -374,12 +375,12 @@ public final class OIOUBLLegacyValidation
                    .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (new ClassPathResource (sPath +
                                                                                                 "DK-PEPPOLBIS-T71.xslt",
                                                                                                 _getCL ()),
-                                                                         CXsltProcessor.PHOXTROT,
+                                                                         PhiveRulesXsltProcessor.PHOXTROT,
                                                                          null))
                    .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (new ClassPathResource (sPath +
                                                                                                 "OIOUBL-Message-Level-Response.xslt",
                                                                                                 _getCL ()),
-                                                                         CXsltProcessor.PHOXTROT,
+                                                                         PhiveRulesXsltProcessor.PHOXTROT,
                                                                          null))
                    .registerInto (aRegistry);
     }

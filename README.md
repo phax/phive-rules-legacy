@@ -9,7 +9,7 @@
 
 A set of preconfigured **legacy** validation rules for PHIVE (Philip Helger Integrative Validation Engine) - pronounced `[ˈfaɪv]`.
 
-This project holds the **outdated rule sets** - validation rules for document format versions that are no longer current, but that still need to be available for validating older documents. It was extracted from [phive-rules](https://github.com/phax/phive-rules) in 2026, so that the current rules can be built and released without carrying the accumulated weight of all historic rule sets. It is versioned in lockstep with `phive-rules`, starting at `4.6.0`.
+This project holds the **outdated rule sets** - validation rules for document format versions that are no longer current, but that still need to be available for validating older documents. It was extracted from [phive-rules](https://github.com/phax/phive-rules) in 2026, so that the current rules can be built and released without carrying the accumulated weight of all historic rule sets. It was versioned in lockstep with `phive-rules` from `4.6.0` to `4.x`; v5.0.0 builds on phive-rules 5.1.0, because phive-rules skipped 5.0.0.
 
 This project is part of my Peppol solution stack. See https://github.com/phax/peppol for other components and libraries in that area.
 
@@ -103,12 +103,13 @@ ValidationRulesRegistrar.registerAllValidationRules (aRegistry);
 
 v5.0.0 - work in progress
 * Requires Java 21 as the minimum version (was Java 17)
-* Updated to phive-rules 5.0.0, phive-rules-foundations 6.0.0, phive-rules-shared 2.0.0, phive 13.0.1 and ph-schematron 11.2.0
+* Updated to phive-rules 5.1.0, phive-rules-foundations 6.0.0, phive-rules-shared 2.0.0, phive 13.0.1 and ph-schematron 11.2.0
 * All Schematron XSLTs explicitly use the phoxtrot XSLT processor instead of the default Saxon
   * For the legacy rule sets, performance is less important than for the current ones, so they were not benchmarked per XSLT as in phive-rules
   * Saxon 13.1 cannot compile 49 of the legacy OIOUBL XSLTs (`IllegalStateException: Bad parent pointer in expression tree`, [Saxon issue 7357](https://saxonica.plan.io/issues/7357)) - with phoxtrot they work
 * The OIOUBL 2.0.2 rule sets are created via `ValidationExecutorSchematronBuilder.oioubl`, because `ValidationExecutorSchematron.createOIOUBL` was removed in phive 13
 * No legacy rule depends on the current date, so no time zone is set
+* All modules use the shared XSLT processor instance `PhiveRulesXsltProcessor.PHOXTROT` and the registry based test helpers of `PhiveRulesTestHelper` from phive-rules-shared 2.0.0
 
 v4.6.2 - 2026-11-15
 * Added new submodule `phive-rules-legacy-bom` - a Maven Bill of Materials (BOM) for all phive-rules-legacy artefacts

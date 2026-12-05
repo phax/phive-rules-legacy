@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **phive-rules-legacy** is a Maven multi-module project providing the *outdated* validation rules for [PHIVE](https://github.com/phax/phive) (Philip Helger Integrative Validation Engine): rule sets for document format versions that are no longer current, but that must remain available for validating older documents.
 
-It was extracted from [phive-rules](https://github.com/phax/phive-rules) in 2026 because the deployed JARs had grown too large to release comfortably — the historic rule sets dominated the payload. It is versioned in lockstep with `phive-rules`, **starting at `4.6.0`**.
+It was extracted from [phive-rules](https://github.com/phax/phive-rules) in 2026 because the deployed JARs had grown too large to release comfortably — the historic rule sets dominated the payload. It was versioned in lockstep with `phive-rules` **from `4.6.0`** through 4.x; phive-rules-legacy 5.0.0 builds on phive-rules 5.1.0 (phive-rules skipped 5.0.0 because of a version clash of `phive-rules-brazil`), so the versions are no longer identical.
 
 Part of the Peppol solution stack: https://github.com/phax/peppol
 
@@ -60,7 +60,7 @@ phive-rules-{format}-legacy/
     └── test-files/{version}/                # Sample XML documents
 ```
 
-The shared base — `IValidationRulesRegistrarSPI`, `ValidationRulesRegistrar`, `DVRHelper`, `PhiveRulesHelper`, `PhiveRulesUBLHelper`, `PhiveRulesCIIHelper`, `PhiveRulesTestHelper` — lives in the standalone `phive-rules-shared` project (package `com.helger.phive.rules.shared`) and is consumed as an external dependency. Do **not** use the deprecated `com.helger.phive.rules.api` package.
+The shared base — `IValidationRulesRegistrarSPI`, `ValidationRulesRegistrar`, `DVRHelper`, `PhiveRulesHelper`, `PhiveRulesUBLHelper`, `PhiveRulesCIIHelper`, `PhiveRulesXsltProcessor`, `PhiveRulesTestHelper` — lives in the standalone `phive-rules-shared` project (package `com.helger.phive.rules.shared`) and is consumed as an external dependency. Do **not** use the deprecated `com.helger.phive.rules.api` package.
 
 ### Adding a rule set to this repository
 
@@ -81,8 +81,8 @@ Same as `phive-rules`: **ph-commons 12.x** and **JSpecify** nullness annotations
 
 Validation rules are pre-compiled: `.sch` → `.xslt` via `ph-schematron-maven-plugin`. The compiled XSLT files are committed under `src/main/resources/external/schematron/`. The plugin executions are commented out in the module POMs; they exist for reference only — legacy rule sets are frozen and should not need regeneration.
 
-XSLT processor and time zone (since 5.0.0): every `createXslt…` call passes `CXsltProcessor.PHOXTROT` (a package-private constants class per module, one shared instance) and the time zone `null`.
-- All legacy rule sets use phoxtrot. Unlike in `phive-rules`, the processor is not chosen per XSLT by a benchmark: performance matters less here, and Saxon 13.1 cannot compile 49 of the OIOUBL XSLTs ([Saxon issue 7357](https://saxonica.plan.io/issues/7357)). A rule set moved here from `phive-rules` switches to `CXsltProcessor.PHOXTROT` as well.
+XSLT processor and time zone (since 5.0.0): every `createXslt…` call passes `PhiveRulesXsltProcessor.PHOXTROT` (the shared instance from `phive-rules-shared`) and the time zone `null`.
+- All legacy rule sets use phoxtrot. Unlike in `phive-rules`, the processor is not chosen per XSLT by a benchmark: performance matters less here, and Saxon 13.1 cannot compile 49 of the OIOUBL XSLTs ([Saxon issue 7357](https://saxonica.plan.io/issues/7357)). A rule set moved here from `phive-rules` switches to `PhiveRulesXsltProcessor.PHOXTROT` as well.
 - No legacy XSLT uses `current-date()`/`current-dateTime()`/`implicit-timezone()` in a rule (OIOUBL 3.0.1 `OIOUBL-Invoice-Response.xslt` only writes `current-dateTime()` into its metadata), so no time zone is set. Check moved XSLTs for these functions; the 16 OIOUBL 2.0.2 `.xsl` files are UTF-16 encoded, so search them decoded, not with a plain `grep`.
 - The OIOUBL 2.0.2 rule sets use the validation type `SCHEMATRON_OIOUBL` via `ValidationExecutorSchematronBuilder.oioubl` (`OIOUBLLegacyValidation._createOIOUBL`); their XSLTs declare version 1.0.
 

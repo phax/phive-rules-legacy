@@ -34,6 +34,7 @@ import com.helger.phive.api.executorset.IValidationExecutorSetRegistry;
 import com.helger.phive.rules.shared.PhiveRulesCIIHelper;
 import com.helger.phive.rules.shared.PhiveRulesUBLHelper;
 import com.helger.phive.rules.shared.DVRHelper;
+import com.helger.phive.rules.shared.PhiveRulesXsltProcessor;
 import com.helger.phive.xml.executorset.VesXmlBuilder;
 import com.helger.phive.xml.source.IValidationSourceXML;
 import com.helger.ubl21.UBL21Marshaller;
@@ -156,10 +157,10 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllInvoiceXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (INVOICE_UBL_CEN,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (INVOICE_UBL_PEPPOL,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -170,10 +171,10 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllCreditNoteXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (INVOICE_UBL_CEN,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (INVOICE_UBL_PEPPOL,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -184,10 +185,10 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (CCIID16B.getXSDResource ())
                  .addSchematron (PhiveRulesCIIHelper.createXslt2CiiD16B (INVOICE_CII_CEN,
-                                                                         CXsltProcessor.PHOXTROT,
+                                                                         PhiveRulesXsltProcessor.PHOXTROT,
                                                                          null))
                  .addSchematron (PhiveRulesCIIHelper.createXslt2CiiD16B (INVOICE_CII_PEPPOL,
-                                                                         CXsltProcessor.PHOXTROT,
+                                                                         PhiveRulesXsltProcessor.PHOXTROT,
                                                                          null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -198,7 +199,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllOrderXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (ORDER,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -209,7 +210,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllDespatchAdviceXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (DESPATCH_ADVICE,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -220,7 +221,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllCatalogueXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (CATALOGUE,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -231,7 +232,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllApplicationResponseXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (CATALOGUE_RESPONSE,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -242,7 +243,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllApplicationResponseXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (MLR,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -253,7 +254,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllOrderResponseXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (ORDER_RESPONSE,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -264,7 +265,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllCatalogueXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (PUNCH_OUT,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -275,7 +276,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllOrderResponseXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (ORDER_AGREEMENT,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
     VesXmlBuilder.builder ()
@@ -286,7 +287,7 @@ public final class PeppolValidation3_14_0
                  .validTo (PeppolValidation3_15_0.VALID_PER_UTC)
                  .addXSD (UBL21Marshaller.getAllApplicationResponseXSDs ())
                  .addSchematron (PhiveRulesUBLHelper.createXslt2Ubl21 (INVOICE_MESSAGE_RESPONSE,
-                                                                       CXsltProcessor.PHOXTROT,
+                                                                       PhiveRulesXsltProcessor.PHOXTROT,
                                                                        null))
                  .registerInto (aRegistry);
   }
