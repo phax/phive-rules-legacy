@@ -27,7 +27,7 @@
   </parent>
   <groupId>com.helger.phive.rules</groupId>
   <artifactId>phive-rules-legacy-bom</artifactId>
-  <version>5.0.0-SNAPSHOT</version>
+  <version>5.0.0</version>
   <packaging>pom</packaging>
   <name>phive-rules-legacy-bom</name>
   <description>Bill of Materials for all phive-rules-legacy artifacts</description>
@@ -71,4 +71,8 @@
       </dependency>
     </dependencies>
   </dependencyManagement>
+
+  <scm>
+    <tag>phive-rules-legacy-parent-pom-5.0.0</tag>
+  </scm>
 </project>
