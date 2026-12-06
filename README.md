@@ -101,7 +101,7 @@ ValidationRulesRegistrar.registerAllValidationRules (aRegistry);
 
 # News and noteworthy
 
-v5.0.0 - work in progress
+v5.0.0 - 2026-12-06
 * Requires Java 21 as the minimum version (was Java 17)
 * Updated to phive-rules 5.1.0, phive-rules-foundations 6.0.0, phive-rules-shared 2.0.0, phive 13.0.1 and ph-schematron 11.2.0
 * All Schematron XSLTs explicitly use the phoxtrot XSLT processor instead of the default Saxon
