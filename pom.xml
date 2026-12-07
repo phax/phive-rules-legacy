@@ -73,7 +73,7 @@
     <phive-rules-foundations.version>6.0.0</phive-rules-foundations.version>
     <!-- The phive-rules version this project builds against. Switch from
          the SNAPSHOT to the final version once phive-rules 5.1.0 is released. -->
-    <phive-rules.version>5.1.0</phive-rules.version>
+    <phive-rules.version>5.1.1</phive-rules.version>
 
     <peppol-commons.version>13.4.1</peppol-commons.version>
     <ph-cii.version>4.1.4</ph-cii.version>
