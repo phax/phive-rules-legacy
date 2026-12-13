@@ -102,7 +102,9 @@ ValidationRulesRegistrar.registerAllValidationRules (aRegistry);
 # News and noteworthy
 
 v5.0.1 - work in progress
+* Requires at least ph-commons 12.9.2
 * The UBL 2.1 namespace URIs for the Schematron namespace contexts are now taken from `EUBL21DocumentType` instead of creating a `UBL21Marshaller`, which speeds up the registration
+* Added the new class `CPhiveRulesLegacyVersion` in `phive-rules-peppol-legacy` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `phive-rules-legacy-version.properties`
 
 v5.0.0 - 2026-12-06
 * Requires Java 21 as the minimum version (was Java 17)

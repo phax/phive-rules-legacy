@@ -16,6 +16,8 @@ The repository contains 4 modules:
 - `phive-rules-peppol-legacy` — older Peppol rule sets
 - `phive-rules-all-legacy` — the aggregator, `PhiveRulesLegacyValidation.initPhiveRulesLegacy`
 
+The library version is available at runtime via `com.helger.phive.peppol.legacy.CPhiveRulesLegacyVersion.BUILD_VERSION` (and `BUILD_TIMESTAMP`), read from `phive-rules-peppol-legacy/src/main/resources/phive-rules-legacy-version.properties` via ph-commons `BuildVersionInfo.readFromClassPath` (needs ph-commons 12.9.2 or later). That file is filtered by Maven (`${project.version}`, `${maven.build.timestamp}`); `phive-rules-peppol-legacy/pom.xml` filters all `*.properties` resources of that module, so do not add `.properties` files there containing `${...}` that must stay literal. It lives in `phive-rules-peppol-legacy` (also reachable via `phive-rules-all-legacy`), not in `phive-rules-oioubl-legacy`.
+
 ## Build Commands
 
 ```bash
